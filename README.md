@@ -36,7 +36,7 @@ git submodule update --init
 </ItemGroup>
 ```
 
-osu!framework 버전은 서브모듈의 osu-xaml과 같은 `2026.1008.0`이며 `Directory.Build.props`에 있습니다.
+osu!framework 버전은 서브모듈의 osu-xaml과 같은 `2026.1222.0`이며 `Directory.Build.props`에 있습니다.
 
 ### 2. 게임 설정
 
